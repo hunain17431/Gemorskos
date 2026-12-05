@@ -1,0 +1,29 @@
+:root {
+  /* Primary colours */
+  --navy: #001C4C;
+  --orange: #C85000;
+  --white: #FFFFFF;
+
+  /* Secondary colours */
+  --light-orange: #E07C48;
+  --dark-navy: #14202E;
+  --medium-blue: #203860;
+
+  /* Neutral colours */
+  --dark-grey: #374151;
+  --grey: #6B7280;
+  --light-grey: #D1D5DB;
+  --off-white: #F3F4F6;
+
+  /* Fonts */
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+
+  /* Type scale */
+  --h1: 32px;
+  --h2: 24px;
+  --h3: 18px;
+  --text: 16px;
+  --small: 12px;
+  --micro: 10px;
+}

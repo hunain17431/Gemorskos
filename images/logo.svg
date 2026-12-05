@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120">
+  <rect x="10" y="15" width="90" height="90" rx="8" fill="#001C4C"/>
+  <text x="55" y="82" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="white" text-anchor="middle">G</text>
+  <rect x="52" y="58" width="38" height="8" rx="2" fill="#C85000"/>
+  <text x="118" y="68" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#001C4C" letter-spacing="3">GEMORSKOS</text>
+  <text x="118" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6B7280" letter-spacing="4">ONLINE NEWSPAPER</text>
+  <rect x="118" y="98" width="120" height="3" rx="1" fill="#C85000"/>
+</svg>
