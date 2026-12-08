@@ -1,29 +1,190 @@
-:root {
-  /* Primary colours */
-  --navy: #001C4C;
-  --orange: #C85000;
-  --white: #FFFFFF;
+* {
+    box-sizing: border-box;
+}
 
-  /* Secondary colours */
-  --light-orange: #E07C48;
-  --dark-navy: #14202E;
-  --medium-blue: #203860;
+.contact-page {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--dark-grey);
+    font-family: var(--font-body);
+    font-size: var(--text);
 
-  /* Neutral colours */
-  --dark-grey: #374151;
-  --grey: #6B7280;
-  --light-grey: #D1D5DB;
-  --off-white: #F3F4F6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
 
-  /* Fonts */
-  --font-heading: Georgia, "Times New Roman", serif;
-  --font-body: Arial, Helvetica, sans-serif;
+.contact-page main {
+    flex: 1;
+}
 
-  /* Type scale */
-  --h1: 32px;
-  --h2: 24px;
-  --h3: 18px;
-  --text: 16px;
-  --small: 12px;
-  --micro: 10px;
+
+/* Introduction */
+
+.contact-intro {
+    background-color: var(--off-white);
+    padding: 48px 32px;
+}
+
+.subtitle {
+    color: var(--orange);
+    font-size: var(--small);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.contact-intro h1 {
+    color: var(--navy);
+    font-family: var(--font-heading);
+    font-size: var(--h1);
+    margin: 12px 0 16px;
+}
+
+.contact-intro p {
+    margin: 0;
+}
+
+
+/* Contact section */
+
+.contact-content {
+    display: flex;
+    gap: 48px;
+
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 48px 32px;
+}
+
+
+/* Left side Contact information */
+
+.contact-info {
+    width: 30%;
+}
+
+.contact-info h2 {
+    color: var(--navy);
+    font-family: var(--font-heading);
+    font-size: var(--h2);
+    margin-top: 0;
+}
+
+.info-item {
+    margin-bottom: 20px;
+}
+
+.info-item h3 {
+    color: var(--orange);
+    font-size: var(--small);
+    letter-spacing: 1px;
+    margin: 0 0 6px;
+}
+
+.info-item p {
+    line-height: 1.5;
+    margin: 0;
+}
+
+.contact-note {
+    color: var(--grey);
+    font-size: var(--small);
+}
+
+
+/* Right side Contact form */
+
+.contact-form {
+    flex: 1;
+    background-color: var(--white);
+
+    border: 1px solid var(--light-grey);
+    border-top: 4px solid var(--orange);
+    border-radius: 12px;
+
+    padding: 24px;
+}
+
+.contact-form h2 {
+    color: var(--navy);
+    font-family: var(--font-heading);
+    font-size: var(--h2);
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+
+/* Name and email next to each other */
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Form fields */
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: var(--small);
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 10px 14px;
+
+    border: 1px solid var(--light-grey);
+    border-radius: 6px;
+
+    font-family: var(--font-body);
+    font-size: var(--text);
+    color: var(--dark-grey);
+}
+
+.form-group textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 1px solid var(--navy);
+    border-color: var(--navy);
+}
+
+
+/* Send message button */
+
+.send-btn {
+    background-color: var(--orange);
+    color: var(--white);
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 12px 24px;
+
+    font-family: var(--font-body);
+    font-size: var(--small);
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color: var(--navy);
 }
