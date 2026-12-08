@@ -1,0 +1,38 @@
+
+.site-footer {
+    background-color: var(--navy);
+    color: var(--light-grey);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 32px;
+    font-family: var(--font-body);
+}
+
+.site-footer .logo img {
+    width: 160px;
+    height: auto;
+    display: block;
+}
+
+.site-footer nav {
+    display: flex;
+    gap: 24px;
+}
+
+.site-footer nav a {
+    color: var(--white);
+    font-size: var(--small);
+    text-decoration: none;
+}
+
+.site-footer nav a:hover {
+    color: var(--light-orange);
+}
+
+.site-footer p {
+    font-size: var(--small);
+    margin: 0;
+}

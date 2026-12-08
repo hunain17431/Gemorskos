@@ -1,0 +1,63 @@
+
+.site-head {
+    background-color: var(--navy);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 32px;
+}
+
+.site-head .logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+.site-head nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.site-head nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: var(--small);
+}
+
+.site-head nav a:hover {
+    color: var(--light-orange);
+}
+
+.site-head .active {
+    font-weight: bold;
+}
+
+.site-head .login-btn {
+    background-color: var(--orange);
+    color: var(--white);
+
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.site-head .login-btn:hover {
+    background-color: var(--light-orange);
+    color: var(--navy);
+}
+
+@media (max-width: 640px) {
+    .site-head {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .site-head nav {
+        justify-content: center;
+    }
+}
