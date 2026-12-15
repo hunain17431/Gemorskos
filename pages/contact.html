@@ -3,10 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <link rel="stylesheet" href="style/contact.css">
+    <title>Contact | Gemorskos</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/contact.css">
 </head>
-<body>
-    
+
+<body class="contact-page">
+
+    <main>
+        <section class="contact-intro">
+            <span class="subtitle">GET IN TOUCH</span>
+            <h1>Contact us</h1>
+            <p>Questions, tips or feedback? Reach the Gemorskos newsroom below.</p>
+        </section>
+
+        <section class="contact-content">
+
+            <div class="contact-info">
+                <h2>Newsroom details</h2>
+
+                <div class="info-item">
+                    <h3>ADDRESS</h3>
+                    <p>Gemorskos Mediahuis<br>Mediaplein 1<br>7811 Emmen, Netherlands</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>EMAIL</h3>
+                    <p>nieuws@gemorskos.local</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>PHONE</h3>
+                    <p>+31 591 000 000</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>HOURS</h3>
+                    <p>Monday to Friday, 09:00 to 18:00</p>
+                </div>
+
+                <p class="contact-note">Contact details are placeholders.</p>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send us a message</h2>
+
+                <form>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Write your message..."></textarea>
+                    </div>
+
+                    <button type="button" class="send-btn">Send message</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
 </body>
 </html>
