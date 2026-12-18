@@ -20,9 +20,10 @@
 
 .login-close {
     position: absolute;
+    text-decoration: none;
     top: 16px;
     right: 20px;
-    color: var(--grey);
+    color: var(--orange);
     font-size: 22px;
 }
 
